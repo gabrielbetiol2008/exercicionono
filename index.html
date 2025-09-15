@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercícios JavaScript</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body onload="exercicio18()">
+    <div class="container">
+        <h1>Exercícios JavaScript</h1>
+        
+        <!-- Exercício 1: Alerta ao carregar -->
+        <div class="exercise">
+            <h3>Exercício 1 - Alerta ao Carregar</h3>
+            <p>Abra o console do navegador para ver o alerta que aparece ao carregar a página.</p>
+        </div>
+
+        <!-- Exercício 2: innerHTML -->
+        <div class="exercise">
+            <h3>Exercício 2 - innerHTML</h3>
+            <div id="frase">Texto será alterado aqui</div>
+        </div>
+
+        <!-- Exercício 3: Alterar conteúdo com botão -->
+        <div class="exercise">
+            <h3>Exercício 3 - Alterar Conteúdo</h3>
+            <div id="conteudo">Conteúdo original</div>
+            <button onclick="exercicio3()">Alterar Conteúdo</button>
+        </div>
+
+        <!-- Exercício 4: Função com parâmetros -->
+        <div class="exercise">
+            <h3>Exercício 4 - Função com Parâmetros</h3>
+            <div id="resultado-calculo"></div>
+            <button onclick="exercicio4()">Calcular 5 + 3</button>
+        </div>
+
+        <!-- Exercício 5: Display none -->
+        <div class="exercise">
+            <h3>Exercício 5 - Display None</h3>
+            <div id="elemento-ocultar">Este elemento será ocultado</div>
+            <button onclick="exercicio5()">Ocultar Elemento</button>
+        </div>
+
+        <!-- Exercício 6: Alterar cor ao passar mouse -->
+        <div class="exercise">
+            <h3>Exercício 6 - Alterar Cor com Mouse</h3>
+            <div id="div-cor" onmouseover="exercicio6()">Passe o mouse aqui</div>
+        </div>
+
+        <!-- Exercício 7: Alert ao pressionar tecla -->
+        <div class="exercise">
+            <h3>Exercício 7 - Alert com Tecla</h3>
+            <input type="text" onkeydown="exercicio7()" placeholder="Pressione qualquer tecla">
+        </div>
+
+        <!-- Exercício 8: Alterar texto do parágrafo -->
+        <div class="exercise">
+            <h3>Exercício 8 - Alterar Texto</h3>
+            <p id="paragrafo">Texto original do parágrafo</p>
+            <button onclick="exercicio8()">Alterar Texto</button>
+        </div>
+
+        <!-- Exercício 9: Variável com innerHTML -->
+        <div class="exercise">
+            <h3>Exercício 9 - Variável</h3>
+            <div id="valor-variavel"></div>
+        </div>
+
+        <!-- Exercício 10: Constante -->
+        <div class="exercise">
+            <h3>Exercício 10 - Constante</h3>
+            <div id="valor-constante"></div>
+        </div>
+
+        <!-- Exercício 11: Saudação personalizada -->
+        <div class="exercise">
+            <h3>Exercício 11 - Saudação</h3>
+            <input type="text" id="campo-nome" placeholder="Digite seu nome">
+            <button onclick="exercicio11()">Gerar Saudação</button>
+            <div id="saudacao"></div>
+        </div>
+
+        <!-- Exercício 12: Select onchange -->
+        <div class="exercise">
+            <h3>Exercício 12 - Select onChange</h3>
+            <select onchange="exercicio12(this.value)">
+                <option value="">Selecione uma opção</option>
+                <option value="JavaScript">JavaScript</option>
+                <option value="HTML">HTML</option>
+                <option value="CSS">CSS</option>
+            </select>
+            <div id="valor-select"></div>
+        </div>
+
+        <!-- Exercício 13: Mouseover fonte -->
+        <div class="exercise">
+            <h3>Exercício 13 - Mouseover Fonte</h3>
+            <p id="texto-fonte" onmouseover="exercicio13()">Passe o mouse para aumentar a fonte</p>
+        </div>
+
+        <!-- Exercício 14: Mouseout restaurar -->
+        <div class="exercise">
+            <h3>Exercício 14 - Mouseout Restaurar</h3>
+            <p id="texto-restaurar" onmouseover="exercicio13_14()" onmouseout="exercicio14()">Passe o mouse e depois tire para ver o efeito</p>
+        </div>
+
+        <!-- Exercício 15: Script externo -->
+        <div class="exercise">
+            <h3>Exercício 15 - Script Externo</h3>
+            <button onclick="funcaoExterna()">Chamar Função Externa</button>
+            <div id="resultado-externo"></div>
+        </div>
+
+        <!-- Exercício 16: Validar campo vazio -->
+        <div class="exercise">
+            <h3>Exercício 16 - Validar Campo</h3>
+            <input type="text" id="campo-validar" placeholder="Digite algo">
+            <button onclick="exercicio16()">Validar Campo</button>
+            <div id="resultado-validacao"></div>
+        </div>
+
+        <!-- Exercício 17: Alterar visibilidade -->
+        <div class="exercise">
+            <h3>Exercício 17 - Visibilidade</h3>
+            <div id="elemento-visibilidade">Este elemento mudará de visibilidade</div>
+            <button onclick="exercicio17()">Toggle Visibilidade</button>
+        </div>
+
+        <!-- Exercício 18: onload -->
+        <div class="exercise">
+            <h3>Exercício 18 - onLoad</h3>
+            <div id="mensagem-load"></div>
+        </div>
+
+        <!-- Exercício 19: Quadrado de um número -->
+        <div class="exercise">
+            <h3>Exercício 19 - Quadrado</h3>
+            <input type="number" id="numero" placeholder="Digite um número">
+            <button onclick="exercicio19()">Calcular Quadrado</button>
+            <div id="resultado-quadrado"></div>
+        </div>
+
+        <!-- Exercício 20: Duas funções -->
+        <div class="exercise">
+            <h3>Exercício 20 - Duas Funções</h3>
+            <div id="resultado-funcao1"></div>
+            <div id="resultado-funcao2"></div>
+            <button onclick="exercicio20()">Executar Duas Funções</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
